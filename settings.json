@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "Solo",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "Solo",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "BloodBarry.aternos.me",
+    "port": 21650,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -32,14 +32,13 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to SoloPlayz!",
-        "Want Cheap Premium MC Server? https://discord.gg/VRMUnDkf95"
+        "Subscribe to @NethronixShorts!",
       ]
     },
     "chat-log": true,
     "auto-reconnect": true,
-    "auto-reconnect-delay": 2000,
-    "max-reconnect-delay": 120000
+    "auto-reconnect-delay": 200000000,
+    "max-reconnect-delay": 12000000000000
   },
   "movement": {
     "enabled": true,
